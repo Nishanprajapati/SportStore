@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Sports Store</title>
+    <link rel="stylesheet" href="style.css?v=10">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Sports<span>Store</span></a>
+        <nav>
+            <a href="index.html">Store Home</a>
+            <a href="admin.html" class="active">Admin</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section admin-page">
+            <div class="page-header">
+                <h1>Admin Dashboard</h1>
+                <p class="section-subtitle">Manage orders, users, products, and contact messages</p>
+            </div>
+
+            <!-- Login -->
+            <div id="admin-login-panel" class="content-panel admin-login-panel">
+                <h2 class="panel-title">Admin Login</h2>
+                <div class="panel-divider"></div>
+                <form id="admin-login-form">
+                    <input type="email" id="admin-email" placeholder="Admin Email" required>
+                    <input type="password" id="admin-password" placeholder="Admin Password" required>
+                    <button type="submit">Login as Admin</button>
+                </form>
+            </div>
+
+            <!-- Dashboard -->
+            <div id="admin-dashboard" class="admin-dashboard hidden">
+                <div class="admin-topbar content-panel">
+                    <p id="admin-welcome">Welcome, Admin</p>
+                    <button type="button" id="admin-logout-btn" class="btn btn-secondary btn-sm">Logout</button>
+                </div>
+
+                <div class="admin-tabs content-panel">
+                    <button type="button" class="admin-tab active" data-tab="orders">All Orders</button>
+                    <button type="button" class="admin-tab" data-tab="users">Registered Users</button>
+                    <button type="button" class="admin-tab" data-tab="contact">Contact Messages</button>
+                    <button type="button" class="admin-tab" data-tab="product-list">All Products</button>
+                    <button type="button" class="admin-tab" data-tab="add-product">Add Product</button>
+                </div>
+
+                <div id="tab-orders" class="content-panel admin-tab-panel">
+                    <h2 class="panel-title">All Orders</h2>
+                    <div class="panel-divider"></div>
+                    <div id="orders-table-wrap" class="table-wrap"></div>
+                </div>
+
+                <div id="tab-users" class="content-panel admin-tab-panel hidden">
+                    <h2 class="panel-title">Registered Users</h2>
+                    <div class="panel-divider"></div>
+                    <div id="users-table-wrap" class="table-wrap"></div>
+                </div>
+
+                <div id="tab-contact" class="content-panel admin-tab-panel hidden">
+                    <h2 class="panel-title">Contact Messages</h2>
+                    <div class="panel-divider"></div>
+                    <div id="contact-table-wrap" class="table-wrap"></div>
+                </div>
+
+                <div id="tab-product-list" class="content-panel admin-tab-panel hidden">
+                    <h2 class="panel-title">All Products</h2>
+                    <div class="panel-divider"></div>
+                    <div id="products-table-wrap" class="table-wrap"></div>
+                </div>
+
+                <div id="tab-add-product" class="content-panel admin-tab-panel hidden">
+                    <h2 class="panel-title">Add New Product</h2>
+                    <div class="panel-divider"></div>
+                    <form id="add-product-form" class="admin-product-form">
+                        <input type="text" id="product-name" placeholder="Product Name" required>
+                        <textarea id="product-description" placeholder="Product Description" rows="3" required></textarea>
+                        <input type="number" id="product-price" placeholder="Price (Rs)" min="0.01" step="0.01" required>
+                        <label class="file-upload-label" for="product-image">Product Image *</label>
+                        <input type="file" id="product-image" accept="image/*" required>
+                        <div id="product-image-preview" class="image-preview hidden"></div>
+                        <div class="admin-inline-add">
+                            <select id="product-category" required>
+                                <option value="" disabled selected>Select Category</option>
+                            </select>
+                            <input type="text" id="new-category-name" placeholder="New category name">
+                            <button type="button" id="add-category-btn" class="btn btn-secondary btn-sm">Add Category</button>
+                        </div>
+                        <input type="number" id="product-stock" placeholder="Stock Quantity (e.g. 10)" min="0" required>
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="product-featured" checked>
+                            Show on homepage (Featured)
+                        </label>
+                        <button type="submit">Add Product</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sports Store. Admin Panel</p>
+    </footer>
+
+    <div class="toast-container" id="toast-container"></div>
+    <script src="admin.js?v=13"></script>
+</body>
+
+</html>

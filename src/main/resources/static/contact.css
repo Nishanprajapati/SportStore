@@ -1,0 +1,18 @@
+.contact-section {
+    min-height: calc(100vh - 180px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.contact-container {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+}
+
+.contact-container textarea {
+    height: 130px;
+    resize: vertical;
+}

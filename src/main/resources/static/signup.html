@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup - Sports Store</title>
+    <link rel="stylesheet" href="style.css?v=6">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Sports<span>Store</span></a>
+        <nav>
+            <a href="index.html" data-page="index.html">Home</a>
+            <a href="product.html" data-page="product.html">Products</a>
+            <a href="categories.html" data-page="categories.html">Categories</a>
+            <a href="cart.html" data-page="cart.html">Cart</a>
+            <a href="contact.html" data-page="contact.html">Contact</a>
+            <span class="nav-auth-guest">
+                <a href="login.html" data-page="login.html" class="nav-cta">Login</a>
+                <a href="signup.html" data-page="signup.html" class="nav-signup">Signup</a>
+            </span>
+            <span class="nav-auth-user hidden">
+                <button type="button" id="nav-logout-btn" class="nav-logout">Logout</button>
+            </span>
+        </nav>
+    </header>
+
+    <main>
+        <section class="auth-section">
+            <div class="form-box">
+                <h1>Create Account</h1>
+                <p>Join Sports Store today</p>
+                <form>
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Phone Number (e.g. 9841234567)" inputmode="numeric"
+                        pattern="^(\+977|977|0)?9[0-9]{9}$"
+                        title="Enter a valid 10-digit Nepali mobile number (e.g. 9841234567)"
+                        maxlength="14" required>
+                    <input type="text" placeholder="Location (City, Address)" required>
+                    <input type="password" placeholder="Password" minlength="6" required>
+                    <input type="password" placeholder="Confirm Password" minlength="6" required>
+                    <button type="submit">Sign Up</button>
+                    <p class="form-footer">Already have an account? <a href="login.html">Login</a></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sports Store. All Rights Reserved.</p>
+    </footer>
+
+    <div class="toast-container" id="toast-container"></div>
+    <script src="app.js?v=14"></script>
+</body>
+
+</html>

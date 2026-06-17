@@ -1,0 +1,11 @@
+.signup-section {
+    min-height: calc(100vh - 180px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.signup-box {
+    text-align: center;
+}

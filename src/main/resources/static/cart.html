@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Sports Store</title>
+    <link rel="stylesheet" href="style.css?v=9">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Sports<span>Store</span></a>
+        <nav>
+            <a href="index.html" data-page="index.html">Home</a>
+            <a href="product.html" data-page="product.html">Products</a>
+            <a href="categories.html" data-page="categories.html">Categories</a>
+            <a href="cart.html" data-page="cart.html">Cart</a>
+            <a href="contact.html" data-page="contact.html">Contact</a>
+            <span class="nav-auth-guest">
+                <a href="login.html" data-page="login.html" class="nav-cta">Login</a>
+                <a href="signup.html" data-page="signup.html" class="nav-signup">Signup</a>
+            </span>
+            <span class="nav-auth-user hidden">
+                <button type="button" id="nav-logout-btn" class="nav-logout">Logout</button>
+            </span>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cart-section page-section">
+            <div class="page-header">
+                <h1>Your Shopping Cart</h1>
+                <p class="section-subtitle">Review items before payment</p>
+            </div>
+            <div class="content-panel">
+                <div class="cart-layout">
+                    <div class="cart-container"></div>
+                    <div class="cart-summary"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sports Store. All Rights Reserved.</p>
+    </footer>
+
+    <div class="toast-container" id="toast-container"></div>
+
+    <div id="payment-modal" class="payment-modal hidden" aria-hidden="true">
+        <div class="payment-modal-backdrop" id="payment-modal-backdrop"></div>
+        <div class="payment-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="payment-modal-title">
+            <button type="button" class="payment-modal-close" id="payment-modal-close" aria-label="Close">&times;</button>
+            <div id="payment-modal-body"></div>
+        </div>
+    </div>
+
+    <script src="app.js?v=15"></script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Sports Store</title>
+    <link rel="stylesheet" href="style.css?v=11">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Sports<span>Store</span></a>
+        <nav>
+            <a href="index.html" data-page="index.html">Home</a>
+            <a href="product.html" data-page="product.html">Products</a>
+            <a href="categories.html" data-page="categories.html">Categories</a>
+            <a href="cart.html" data-page="cart.html">Cart</a>
+            <a href="contact.html" data-page="contact.html">Contact</a>
+            <span class="nav-auth-guest">
+                <a href="login.html" data-page="login.html" class="nav-cta">Login</a>
+                <a href="signup.html" data-page="signup.html" class="nav-signup">Signup</a>
+            </span>
+            <span class="nav-auth-user hidden">
+                <button type="button" id="nav-logout-btn" class="nav-logout">Logout</button>
+            </span>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section products-page">
+            <div class="page-header">
+                <h1>All Products</h1>
+                <p class="section-subtitle" id="products-subtitle">Explore our full sports collection</p>
+            </div>
+
+            <div class="content-panel">
+                <div class="product-toolbar">
+                    <p id="product-count">Loading products...</p>
+                    <a href="categories.html">Filter by Category</a>
+                </div>
+                <div class="product-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sports Store. All Rights Reserved.</p>
+    </footer>
+
+    <div class="toast-container" id="toast-container"></div>
+    <script src="app.js?v=12"></script>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Store</title>
+    <link rel="stylesheet" href="style.css?v=11">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Sports<span>Store</span></a>
+        <nav>
+            <a href="index.html" data-page="index.html">Home</a>
+            <a href="product.html" data-page="product.html">Products</a>
+            <a href="categories.html" data-page="categories.html">Categories</a>
+            <a href="cart.html" data-page="cart.html">Cart</a>
+            <a href="contact.html" data-page="contact.html">Contact</a>
+            <span class="nav-auth-guest">
+                <a href="login.html" data-page="login.html" class="nav-cta">Login</a>
+                <a href="signup.html" data-page="signup.html" class="nav-signup">Signup</a>
+            </span>
+            <span class="nav-auth-user hidden">
+                <button type="button" id="nav-logout-btn" class="nav-logout">Logout</button>
+            </span>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section home-page">
+            <div class="page-header">
+                <h1>Welcome to Sports Store</h1>
+                <p class="section-subtitle">Buy premium sports equipment and accessories for every game you love.</p>
+                <div class="page-actions">
+                    <a href="product.html" class="btn">Shop Now</a>
+                    <a href="categories.html" class="btn btn-outline">Browse Categories</a>
+                </div>
+            </div>
+
+            <div class="content-panel">
+                <h2 class="panel-title">Featured Products</h2>
+                <div class="panel-divider"></div>
+                <div class="product-container"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sports Store. All Rights Reserved.</p>
+    </footer>
+
+    <div class="toast-container" id="toast-container"></div>
+    <script src="app.js?v=12"></script>
+</body>
+
+</html>
